@@ -1,0 +1,6 @@
+{
+  "name": "Incident Log Analyzer for On-Call Engineers",
+  "description": "Log preprocessing compression pipeline and AI root-cause analyzer for on-call incident troubleshooting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
